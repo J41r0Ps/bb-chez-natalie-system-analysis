@@ -35,7 +35,7 @@ In dit repository vind je de volgende gedownloade bestanden die onze architectuu
 
 Dit concept is in teamverband ontworpen door:
 
-* **Jairo Nacurena** (Systeemarchitectuur, Data Modellering & Ontwerp)
+* **Jairo Nacurena** 
 * Robin van Loon
 * Sam Verrept
 * Tijs Cluyts
